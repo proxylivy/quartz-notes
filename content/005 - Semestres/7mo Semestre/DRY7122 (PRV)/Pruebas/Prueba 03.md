@@ -1,0 +1,3 @@
+# Info
+
+Dejo las guias hechas como anexos, no las transcribire...

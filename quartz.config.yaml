@@ -110,7 +110,7 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: Minimal
+      theme: Catppuccin
       mode: both
   - source: "@quartz-community/explicit-publish"
     enabled: false
@@ -233,7 +233,7 @@ plugins:
     options:
       links:
         GitHub: https://github.com/proxylivy/quartz-notes
-        GitHub Jacky Source: https://github.com/jackyzha0/quartz
+        "GitHub Jacky Source": https://github.com/jackyzha0/quartz
         Linktree: https://littlelink.proxylivy.work
     layout:
       position: footer

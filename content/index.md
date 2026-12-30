@@ -8,7 +8,7 @@ La idea es tener un "Segundo Cerebro" y externalizar la informacion, inspirado e
 
 Puedes ver como estudio en mi [[800 - Extras/Flujo de Estudio|Flujo de Estudio]]
 
-*Donde comenzar?*
+## Donde comenzar?
 
 - [[005 - Semestres/005 - Semestres|005 - Semestres]]: guardan *qué hice y cuándo*, actividades, pruebas, casos de estudio, por semestre y ramo
 - [[010 - Protocolos/010 - Protocolos|010 - Protocolos]]: Routing, Switching y comunicacion entre dispositivos
@@ -16,11 +16,9 @@ Puedes ver como estudio en mi [[800 - Extras/Flujo de Estudio|Flujo de Estudio]]
 - [[030 - Plataformas/030 - Plataformas|030 - Plataformas]]: Comandos y configuracion en Cisco IOS y Linux
 - [[800 - Extras/800 - Extras|800 - Extras]]: Articulos y Write-Ups personales externos a la malla
 
-*Bibliografia*
+## Descubrimientos
 
-Gran parte de los ramos siguen las certificaciones/libros de Cisco. Puedes consultar la [[800 - Extras/800 - Extras#Bibliografia|Bibliografia]]
-
-*Descubrimientos que merecen reconocimiento*
+Mientras investigaba, he escontrado estos recursos que me parecen geniales ^^
 
 - [TLM Unavarra - Dr. Daniel Morato Oses](https://www.tlm.unavarra.es/~daniel/index.html): Profesor Universitario de la UPNA (Universidad Publica de Navarra)
 	- [Publicaciones](https://www.tlm.unavarra.es/~daniel/publicaciones/index.html)
@@ -28,9 +26,13 @@ Gran parte de los ramos siguen las certificaciones/libros de Cisco. Puedes consu
 - [MIT OCW](https://ocw.mit.edu/) (ENGLISH): Cursos, examenes y videos del MIT completamente gratuitos
 - [Github - psaumur/CCNA_Course_Notes](https://github.com/psaumur/CCNA_Course_Notes) (ENGLISH): Apuntes para CCNA en formato diario
 
-*¿Quieres contactarme?*
+## ¿Quieres contactarme?
 
 ¿Una duda, un consejo o solo ganas de conversar? Puedes encontrarme en mi [Littlelink](https://littlelink.proxylivy.work/), con link a mi [Github](https://github.com/proxylivy), [Linkedin](https://www.linkedin.com/in/gabo-z-montecinos) y más.
 
 > [!QUOTE] Un profesor de redes
 > "*Le pueden pedir ayuda a Diosito, pero Diosito no sabe sobre topologías de red.*"
+
+## Bibliografia
+
+Gran parte de los ramos siguen las certificaciones/libros de Cisco. Puedes consultar la [[800 - Extras/800 - Extras#Bibliografia|Bibliografia]]
